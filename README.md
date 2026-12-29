@@ -55,7 +55,7 @@ FoodBudget/
 1. Склонируйте репозиторий:
 
    ```bash
-   git clone <URL-репозитория>
+   git clone https://github.com/K1rYaCIIe/FoodBudget.git
    cd FoodBudget
    ```
 
